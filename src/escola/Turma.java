@@ -46,10 +46,11 @@ public class Turma {
 
         double somaMediaTurma = 0;
         for (int i = 0; i < quantidadeAlunos; i++){
-            System.out.println(alunos[i].getNomeAluno() + " " + alunos[i].calcularMediaAluno());
+            System.out.println ("================== LISTA DE ALUNOS ==================");
+            System.out.printf (alunos[i].getNomeAluno() + " " + "%.2f\n", alunos[i].calcularMediaAluno());
             somaMediaTurma += alunos[i].calcularMediaAluno();
         }
-        System.out.println("Media geral da turma: " + somaMediaTurma/quantidadeAlunos);
+        System.out.printf("Media geral da turma: %.2f", somaMediaTurma/quantidadeAlunos);
 
 
 
